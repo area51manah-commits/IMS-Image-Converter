@@ -100,7 +100,9 @@ ims-image-converter/
 │  └─ screenshot-mobile.png
 ├─ public/
 │  ├─ _headers                 # Cloudflare Pages caching + security headers
-│  ├─ favicon.svg
+│  ├─ favicon.png              # site icon (280 x 280)
+│  ├─ favicon-32.png           # browser tab icon
+│  ├─ apple-touch-icon.png     # iOS home-screen icon
 │  ├─ ims-header.png           # header logo (provided asset)
 │  ├─ ims-footer.png           # footer logo (provided asset)
 │  └─ robots.txt
